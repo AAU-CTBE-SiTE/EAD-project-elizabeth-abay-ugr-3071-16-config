@@ -1,0 +1,7 @@
+server.port: 8081
+spring:
+  datasource:
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  jpa.hibernate.ddl-auto: update
+jwt.secret: ${JWT_SECRET}
