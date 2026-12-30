@@ -1,6 +1,7 @@
 server.port: 8081
 spring:
   datasource:
+    url: jdbc:postgresql//localhost:5432/auth_ms
     username: postgres
     password: Hello
   jpa.hibernate.ddl-auto: update
