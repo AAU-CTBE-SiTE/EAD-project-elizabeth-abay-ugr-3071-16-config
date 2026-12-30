@@ -1,7 +1,7 @@
 server.port: 8081
 spring:
   datasource:
-    username: ${DB_USER}
-    password: ${DB_PASSWORD}
+    username: postgres
+    password: Hello
   jpa.hibernate.ddl-auto: update
-jwt.secret: ${JWT_SECRET}
+jwt.secret: 4dbcca43fda48396beca1baf5ee4e2a253270a83beecd1af1d87c7a7c2cfe85c
