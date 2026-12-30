@@ -1,1 +1,1 @@
-spring.datasource.url: jdbc:postgresql://auth-db:5432/auth
+spring.datasource.url: jdbc:postgresql://localhost:5432/auth_ms
